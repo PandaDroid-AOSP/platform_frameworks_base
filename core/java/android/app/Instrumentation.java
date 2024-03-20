@@ -75,7 +75,7 @@ import android.view.accessibility.Flags;
 
 import com.android.internal.content.ReferrerIntent;
 
-import com.android.internal.gmscompat.AttestationHooks;
+import com.android.internal.hentaiutils.HentaiSpoofer;
 
 import java.io.File;
 import java.lang.annotation.Retention;
@@ -1383,7 +1383,7 @@ public class Instrumentation {
         Application app = getFactory(context.getPackageName())
                 .instantiateApplication(cl, className);
         app.attach(context);
-        AttestationHooks.initApplicationBeforeOnCreate(context);
+        HentaiSpoofer.initApplicationBeforeOnCreate(context);
         return app;
     }
     
@@ -1402,7 +1402,7 @@ public class Instrumentation {
             ClassNotFoundException {
         Application app = (Application)clazz.newInstance();
         app.attach(context);
-        AttestationHooks.initApplicationBeforeOnCreate(context);
+        HentaiSpoofer.initApplicationBeforeOnCreate(context);
         return app;
     }
 
